@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/pdf/BARDORI_Vietnam_Nightlife_District_Guide_2027_EN.pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/pdf/BARDORI_Vietnam_Nightlife_District_Guide_2027_JA.pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/pdf/BARDORI_Vietnam_Nightlife_District_Guide_2027_KO.pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/pdf/BARDORI_Vietnam_Nightlife_District_Guide_2027_VI.pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://messbrain-dev.github.io/vietnam-nightlife-guide/pdf/BARDORI_Vietnam_Nightlife_District_Guide_2027_ZH.pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
